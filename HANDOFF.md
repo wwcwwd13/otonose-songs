@@ -65,3 +65,12 @@ Select-String -Path songs.json,index.html -Pattern 'VIDEO_ID'
 - `irjNowlxPMc`: raku를 사용한 노래 방송, 8곡.
 - 시작 시각 출처: 아카이브 공개 댓글 `Ugya55a0pAep8kvhQBd4AaABAg`의 세트리스트.
 - 모두 카나데 단독 가창으로 등록하며 원곡의 멤버를 함께 부른 멤버로 표시하지 않는다.
+
+## 방송·영상 추가 (2026-10-12)
+
+- `QvUi6KG4FRI`: 셀프 3D 아코스틱 라이브, 8곡 (`!L|Acoustic Live`).
+- 시작 시각·곡명·아티스트 출처: 공개 세트리스트 댓글 `Ugx4HppJYem5G8053Sh4AaABAg`.
+- 교차 확인: 상세 타임스탬프 댓글 `UgwoZBnq2ag7p62gYcB4AaABAg`. `心に穴が空いた`는 첫 세트리스트의 `1526`초를 사용한다 (상세 댓글은 `1527`초).
+- `LjuKylF4udw`: 신곡 `アイシカケ` 공식 MV, 1곡 (`!V|Official MV`, 기존 MV 형식대로 `0`초).
+- 두 영상 모두 공식 채널의 공개 아카이브이며, 영상 메타데이터의 종료 시각을 확인했다.
+- `夜を待つよ`의 새 아티스트 `Midnight Grand Orchestra`는 `HOLO`로 분류한다.

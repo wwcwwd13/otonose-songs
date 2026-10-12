@@ -1,5 +1,311 @@
 [
  {
+  "title": "アイシカケ",
+  "artist": "音乃瀬奏",
+  "cat": "holo",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 2569,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "LjuKylF4udw",
+    "t": 0,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "裸の心",
+  "artist": "あいみょん",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 2249,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "夜を待つよ",
+  "artist": "Midnight Grand Orchestra",
+  "cat": "holo",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 1779,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "心に穴が空いた",
+  "artist": "ヨルシカ",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 1526,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "明日への手紙",
+  "artist": "手嶌葵",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 1231,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "恋風",
+  "artist": "幾田りら",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 900,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Shiny Smily Story",
+  "artist": "hololive IDOL PROJECT",
+  "cat": "holo",
+  "src": null,
+  "n": 6,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 346,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "6TQEyFUOX1Y",
+    "t": 2101,
+    "d": "2025-08-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nNjpdHfB70Y",
+    "t": 729,
+    "d": "2024-05-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OJM1IyrwAbk",
+    "t": 503,
+    "d": "2024-03-09",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BoT8SjHO5_c",
+    "t": 321,
+    "d": "2023-12-28",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OSnR4RVn99c",
+    "t": 2908,
+    "d": "2023-09-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "GREATEST",
+  "artist": "音乃瀬奏",
+  "cat": "holo",
+  "src": null,
+  "n": 13,
+  "perfs": [
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 115,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "PeitgWu6Yj8",
+    "t": 0,
+    "d": "2026-09-09",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 16135,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "zi60qBQOoxQ",
+    "t": 4098,
+    "d": "2026-01-31",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_8u-fp3L7K0",
+    "t": 1655,
+    "d": "2026-01-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "bTNx6xRYLrQ",
+    "t": 233,
+    "d": "2025-12-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "GoNEvx4LU7U",
+    "t": 980,
+    "d": "2025-12-24",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "PHGOpLwYGtE",
+    "t": 0,
+    "d": "2025-08-04",
+    "a": false,
+    "L": "V|BGM ver.",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "k0CMRZ5cYO4",
+    "t": 970,
+    "d": "2025-07-25",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "eUkFxmnIIOA",
+    "t": 7106,
+    "d": "2025-07-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gT1ARDYPxPs",
+    "t": 18294,
+    "d": "2025-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_Q3feRXFUbI",
+    "t": 3394,
+    "d": "2025-05-30",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "mt8AyISL9Ig",
+    "t": 3554,
+    "d": "2025-04-20",
+    "a": false,
+    "L": "L|The First Note",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
   "title": "You & 合図",
   "artist": "音乃瀬奏",
   "cat": "holo",
@@ -1722,123 +2028,6 @@
     "d": "2026-09-16",
     "a": false,
     "L": "V|Official MV",
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "GREATEST",
-  "artist": "音乃瀬奏",
-  "cat": "holo",
-  "src": null,
-  "n": 12,
-  "perfs": [
-   {
-    "v": "PeitgWu6Yj8",
-    "t": 0,
-    "d": "2026-09-09",
-    "a": false,
-    "L": "V|Official MV",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 16135,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "zi60qBQOoxQ",
-    "t": 4098,
-    "d": "2026-01-31",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "_8u-fp3L7K0",
-    "t": 1655,
-    "d": "2026-01-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "bTNx6xRYLrQ",
-    "t": 233,
-    "d": "2025-12-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "GoNEvx4LU7U",
-    "t": 980,
-    "d": "2025-12-24",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "PHGOpLwYGtE",
-    "t": 0,
-    "d": "2025-08-04",
-    "a": false,
-    "L": "V|BGM ver.",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "k0CMRZ5cYO4",
-    "t": 970,
-    "d": "2025-07-25",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "eUkFxmnIIOA",
-    "t": 7106,
-    "d": "2025-07-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "gT1ARDYPxPs",
-    "t": 18294,
-    "d": "2025-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "_Q3feRXFUbI",
-    "t": 3394,
-    "d": "2025-05-30",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "mt8AyISL9Ig",
-    "t": 3554,
-    "d": "2025-04-20",
-    "a": false,
-    "L": "L|The First Note",
     "r": 1,
     "i": null
    }
@@ -9064,60 +9253,6 @@
     "v": "gZIS-GATJFw",
     "t": 1741,
     "d": "2023-09-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "Shiny Smily Story",
-  "artist": "hololive IDOL PROJECT",
-  "cat": "holo",
-  "src": null,
-  "n": 5,
-  "perfs": [
-   {
-    "v": "6TQEyFUOX1Y",
-    "t": 2101,
-    "d": "2025-08-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nNjpdHfB70Y",
-    "t": 729,
-    "d": "2024-05-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OJM1IyrwAbk",
-    "t": 503,
-    "d": "2024-03-09",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BoT8SjHO5_c",
-    "t": 321,
-    "d": "2023-12-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OSnR4RVn99c",
-    "t": 2908,
-    "d": "2023-09-17",
     "a": false,
     "L": null,
     "r": 1,

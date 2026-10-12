@@ -5,6 +5,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 
 DATES = {
+"QvUi6KG4FRI":"2026-10-12","LjuKylF4udw":"2026-10-12",
 "irjNowlxPMc":"2026-10-06",
 "U-Cs4R1yM3g":"2023-09-12","OSnR4RVn99c":"2023-09-17","NIYGzltMSdw":"2023-09-20",
 "gZIS-GATJFw":"2023-09-28","HIIR1KROS9w":"2023-10-04","r23hvAEALr4":"2023-10-11",
@@ -121,7 +122,7 @@ TITLE_ALIAS = {
  "You＆合図":"You & 合図", "-ERROR":"-ERROR", "ERROR":"-ERROR",
 }
 
-HOLO = {"hololive IDOL PROJECT","hololive Meet Ambassadors","hololiveDreams","ReGLOSS","ReGLOSS×BEMANI","FLOW GLOW","星街すいせい","宝鐘マリン","大空スバル",
+HOLO = {"Midnight Grand Orchestra","hololive IDOL PROJECT","hololive Meet Ambassadors","hololiveDreams","ReGLOSS","ReGLOSS×BEMANI","FLOW GLOW","星街すいせい","宝鐘マリン","大空スバル",
  "常闇トワ","七詩ムメイ","IRyS","AZKi","角巻わため","天音かなた","こぼ・かなえる","瀬名航 feat. AZKi",
  "音乃瀬奏","轟はじめ","一条莉々華","儒烏風亭らでん","hololive English -Advent-"}
 
