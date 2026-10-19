@@ -4,8 +4,17 @@
   "artist": "音乃瀬奏",
   "cat": "holo",
   "src": null,
-  "n": 2,
+  "n": 3,
   "perfs": [
+   {
+    "v": "gX9AoYgK46A",
+    "t": 1390,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
    {
     "v": "QvUi6KG4FRI",
     "t": 2569,
@@ -21,6 +30,411 @@
     "d": "2026-10-12",
     "a": false,
     "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "ビビデバ",
+  "artist": "星街すいせい",
+  "cat": "holo",
+  "src": null,
+  "n": 12,
+  "perfs": [
+   {
+    "v": "gX9AoYgK46A",
+    "t": 1190,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "bTNx6xRYLrQ",
+    "t": 1770,
+    "d": "2025-12-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BJCv-gDPdzQ",
+    "t": 4912,
+    "d": "2025-08-28",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "6TQEyFUOX1Y",
+    "t": 765,
+    "d": "2025-08-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "T4tyP1lqd_E",
+    "t": 1442,
+    "d": "2025-01-27",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "7yd-jMk7lIs",
+    "t": 1243,
+    "d": "2024-11-15",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BILMZyLkaKA",
+    "t": 2830,
+    "d": "2024-10-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 9805,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 1415,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nNjpdHfB70Y",
+    "t": 2467,
+    "d": "2024-05-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "IiVnwOy_CP0",
+    "t": 2215,
+    "d": "2024-05-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Ec8OAZot2-w",
+    "t": 3584,
+    "d": "2024-04-03",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "JANE DOE",
+  "artist": "米津玄師 × 宇多田ヒカル",
+  "cat": "jpop",
+  "src": null,
+  "n": 7,
+  "perfs": [
+   {
+    "v": "gX9AoYgK46A",
+    "t": 864,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "QB2tT48CvOI",
+    "t": 3305,
+    "d": "2026-07-19",
+    "a": false,
+    "L": "L|夏曲ホロ3Dカラオケ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 4691,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "zi60qBQOoxQ",
+    "t": 1999,
+    "d": "2026-01-31",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "bTNx6xRYLrQ",
+    "t": 6813,
+    "d": "2025-12-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "KgEDxIOyQ78",
+    "t": 6515,
+    "d": "2025-12-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 2002,
+    "d": "2025-11-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Mela!",
+  "artist": "緑黄色社会",
+  "cat": "jpop",
+  "src": null,
+  "n": 15,
+  "perfs": [
+   {
+    "v": "gX9AoYgK46A",
+    "t": 545,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "irjNowlxPMc",
+    "t": 2214,
+    "d": "2026-10-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "8JNJ8GYgTQk",
+    "t": 2695,
+    "d": "2026-08-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "fO2ejfMaS4Q",
+    "t": 4743,
+    "d": "2026-03-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "zi60qBQOoxQ",
+    "t": 1616,
+    "d": "2026-01-31",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "VUtZTWnGiKY",
+    "t": 3107,
+    "d": "2025-11-22",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "6TQEyFUOX1Y",
+    "t": 1013,
+    "d": "2025-08-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gT1ARDYPxPs",
+    "t": 15859,
+    "d": "2025-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "T4tyP1lqd_E",
+    "t": 1082,
+    "d": "2025-01-27",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "6MrRFAKM814",
+    "t": 4103,
+    "d": "2024-11-13",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 12835,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 2444,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OJM1IyrwAbk",
+    "t": 1699,
+    "d": "2024-03-09",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "HFY3mVm9fPg",
+    "t": 1614,
+    "d": "2023-11-01",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "r23hvAEALr4",
+    "t": 3237,
+    "d": "2023-10-11",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Pretender",
+  "artist": "Official髭男dism",
+  "cat": "jpop",
+  "src": null,
+  "n": 7,
+  "perfs": [
+   {
+    "v": "gX9AoYgK46A",
+    "t": 80,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "4flP14V9uRI",
+    "t": 394,
+    "d": "2026-06-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 14166,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 5998,
+    "d": "2025-11-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "z1bLSEcoo7E",
+    "t": 2159,
+    "d": "2025-08-09",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Qw3m2ysjEkA",
+    "t": 2643,
+    "d": "2025-04-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "HFY3mVm9fPg",
+    "t": 2460,
+    "d": "2023-11-01",
+    "a": false,
+    "L": null,
     "r": 1,
     "i": null
    }
@@ -415,141 +829,6 @@
     "v": "nNjpdHfB70Y",
     "t": 1536,
     "d": "2024-05-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "Mela!",
-  "artist": "緑黄色社会",
-  "cat": "jpop",
-  "src": null,
-  "n": 14,
-  "perfs": [
-   {
-    "v": "irjNowlxPMc",
-    "t": 2214,
-    "d": "2026-10-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "8JNJ8GYgTQk",
-    "t": 2695,
-    "d": "2026-08-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "fO2ejfMaS4Q",
-    "t": 4743,
-    "d": "2026-03-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "zi60qBQOoxQ",
-    "t": 1616,
-    "d": "2026-01-31",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "VUtZTWnGiKY",
-    "t": 3107,
-    "d": "2025-11-22",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "6TQEyFUOX1Y",
-    "t": 1013,
-    "d": "2025-08-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "gT1ARDYPxPs",
-    "t": 15859,
-    "d": "2025-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "T4tyP1lqd_E",
-    "t": 1082,
-    "d": "2025-01-27",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "6MrRFAKM814",
-    "t": 4103,
-    "d": "2024-11-13",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 12835,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 2444,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OJM1IyrwAbk",
-    "t": 1699,
-    "d": "2024-03-09",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "HFY3mVm9fPg",
-    "t": 1614,
-    "d": "2023-11-01",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "r23hvAEALr4",
-    "t": 3237,
-    "d": "2023-10-11",
     "a": false,
     "L": null,
     "r": 1,
@@ -2934,69 +3213,6 @@
   ]
  },
  {
-  "title": "JANE DOE",
-  "artist": "米津玄師 × 宇多田ヒカル",
-  "cat": "jpop",
-  "src": null,
-  "n": 6,
-  "perfs": [
-   {
-    "v": "QB2tT48CvOI",
-    "t": 3305,
-    "d": "2026-07-19",
-    "a": false,
-    "L": "L|夏曲ホロ3Dカラオケ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 4691,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "zi60qBQOoxQ",
-    "t": 1999,
-    "d": "2026-01-31",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "bTNx6xRYLrQ",
-    "t": 6813,
-    "d": "2025-12-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "KgEDxIOyQ78",
-    "t": 6515,
-    "d": "2025-12-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 2002,
-    "d": "2025-11-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "だから僕は音楽をやめた",
   "artist": "ヨルシカ",
   "cat": "jpop",
@@ -3835,69 +4051,6 @@
     "v": "NIYGzltMSdw",
     "t": 225,
     "d": "2023-09-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "Pretender",
-  "artist": "Official髭男dism",
-  "cat": "jpop",
-  "src": null,
-  "n": 6,
-  "perfs": [
-   {
-    "v": "4flP14V9uRI",
-    "t": 394,
-    "d": "2026-06-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 14166,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 5998,
-    "d": "2025-11-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "z1bLSEcoo7E",
-    "t": 2159,
-    "d": "2025-08-09",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Qw3m2ysjEkA",
-    "t": 2643,
-    "d": "2025-04-17",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "HFY3mVm9fPg",
-    "t": 2460,
-    "d": "2023-11-01",
     "a": false,
     "L": null,
     "r": 1,
@@ -7228,114 +7381,6 @@
     "v": "8GDyZ9EPPMs",
     "t": 1069,
     "d": "2023-12-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "ビビデバ",
-  "artist": "星街すいせい",
-  "cat": "holo",
-  "src": null,
-  "n": 11,
-  "perfs": [
-   {
-    "v": "bTNx6xRYLrQ",
-    "t": 1770,
-    "d": "2025-12-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BJCv-gDPdzQ",
-    "t": 4912,
-    "d": "2025-08-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "6TQEyFUOX1Y",
-    "t": 765,
-    "d": "2025-08-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "T4tyP1lqd_E",
-    "t": 1442,
-    "d": "2025-01-27",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "7yd-jMk7lIs",
-    "t": 1243,
-    "d": "2024-11-15",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BILMZyLkaKA",
-    "t": 2830,
-    "d": "2024-10-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 9805,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 1415,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nNjpdHfB70Y",
-    "t": 2467,
-    "d": "2024-05-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "IiVnwOy_CP0",
-    "t": 2215,
-    "d": "2024-05-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Ec8OAZot2-w",
-    "t": 3584,
-    "d": "2024-04-03",
     "a": false,
     "L": null,
     "r": 1,
