@@ -1,5 +1,752 @@
 [
  {
+  "title": "One Last Kiss",
+  "artist": "宇多田ヒカル",
+  "cat": "anime",
+  "src": "シン・エヴァンゲリオン劇場版",
+  "n": 5,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 4930,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "8JNJ8GYgTQk",
+    "t": 667,
+    "d": "2026-08-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Kib9k58WLn0",
+    "t": 763,
+    "d": "2026-07-01",
+    "a": false,
+    "L": "L|AZKi生誕3Dライブ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 4288,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "4vNBqHltAXs",
+    "t": 685,
+    "d": "2023-10-25",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "不可思議のカルテ",
+  "artist": "青ブタ ヒロインズ",
+  "cat": "anime",
+  "src": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+  "n": 6,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 4645,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 6784,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "zZ2Ce3eDamU",
+    "t": 1423,
+    "d": "2026-04-20",
+    "a": false,
+    "L": "L|IN PROGRESS",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "KgEDxIOyQ78",
+    "t": 4039,
+    "d": "2025-12-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "CCjz0q-Rbwk",
+    "t": 716,
+    "d": "2025-10-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Wreee0go3s4",
+    "t": 1581,
+    "d": "2025-08-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "ホシアイ",
+  "artist": "レフティーモンスターP",
+  "cat": "vocaloid",
+  "src": null,
+  "n": 6,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 4345,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "bTNx6xRYLrQ",
+    "t": 4211,
+    "d": "2025-12-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 8923,
+    "d": "2025-11-06",
+    "a": true,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "IuoVrIn4OcM",
+    "t": 894,
+    "d": "2024-07-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "yi18oU52mgk",
+    "t": 2922,
+    "d": "2024-01-24",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "R7WkWL1zk2g",
+    "t": 458,
+    "d": "2023-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "ドーパミント！BPM103",
+  "artist": "東京事変",
+  "cat": "jpop",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 3897,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_Q3feRXFUbI",
+    "t": 2374,
+    "d": "2025-05-30",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "秘密",
+  "artist": "東京事変",
+  "cat": "jpop",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 3500,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_Q3feRXFUbI",
+    "t": 1820,
+    "d": "2025-05-30",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "余所事",
+  "artist": "におP",
+  "cat": "vocaloid",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 3181,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_Q3feRXFUbI",
+    "t": 2640,
+    "d": "2025-05-30",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "雨音ノイズ",
+  "artist": "40mP",
+  "cat": "vocaloid",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 2836,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gT1ARDYPxPs",
+    "t": 8313,
+    "d": "2025-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "ニア",
+  "artist": "夏代孝明",
+  "cat": "etc",
+  "src": "@utaite",
+  "n": 7,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 2570,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 8561,
+    "d": "2025-11-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 1478,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "yi18oU52mgk",
+    "t": 2600,
+    "d": "2024-01-24",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "yPhXfmeiqas",
+    "t": 1426,
+    "d": "2023-11-22",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "NIYGzltMSdw",
+    "t": 2666,
+    "d": "2023-09-20",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OSnR4RVn99c",
+    "t": 1309,
+    "d": "2023-09-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Cheerful Vibes Echo",
+  "artist": "音乃瀬奏",
+  "cat": "holo",
+  "src": null,
+  "n": 6,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 2200,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 5438,
+    "d": "2025-11-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Wreee0go3s4",
+    "t": 6977,
+    "d": "2025-08-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "MQr9XHYCm5A",
+    "t": 0,
+    "d": "2025-08-10",
+    "a": false,
+    "L": "V|Concept Movie",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "z1bLSEcoo7E",
+    "t": 543,
+    "d": "2025-08-09",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "MUbaO277HNo",
+    "t": 0,
+    "d": "2025-08-09",
+    "a": false,
+    "L": "V|Concept Movie",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "泡沫メイビー",
+  "artist": "ReGLOSS",
+  "cat": "holo",
+  "src": null,
+  "n": 7,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 1994,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gT1ARDYPxPs",
+    "t": 16539,
+    "d": "2025-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "qc2owX4GFwA",
+    "t": 1074,
+    "d": "2025-03-30",
+    "a": false,
+    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "sjJUx-I2Rro",
+    "t": 2320,
+    "d": "2025-01-16",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "wIYvks57cQA",
+    "t": 2453,
+    "d": "2024-09-28",
+    "a": false,
+    "L": "L|ReGLOSS 3Dお披露目",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "fzojx27z2Go",
+    "t": 1458,
+    "d": "2024-08-27",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "-pfI25EsoRs",
+    "t": 0,
+    "d": "2024-08-10",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "LADY",
+  "artist": "米津玄師",
+  "cat": "jpop",
+  "src": null,
+  "n": 8,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 1729,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "4flP14V9uRI",
+    "t": 2979,
+    "d": "2026-06-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "KURAzY1Z7eM",
+    "t": 4007,
+    "d": "2026-01-22",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nHu9HRo-wXM",
+    "t": 2892,
+    "d": "2025-11-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 740,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 5666,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "14p3fI3IiRU",
+    "t": 1653,
+    "d": "2024-02-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "U-Cs4R1yM3g",
+    "t": 324,
+    "d": "2023-09-12",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "地球儀",
+  "artist": "米津玄師",
+  "cat": "anime",
+  "src": "君たちはどう生きるか",
+  "n": 9,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 1436,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "4flP14V9uRI",
+    "t": 1873,
+    "d": "2026-06-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "eUkFxmnIIOA",
+    "t": 6786,
+    "d": "2025-07-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "9wtCB53TKo4",
+    "t": 5629,
+    "d": "2025-02-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "sjJUx-I2Rro",
+    "t": 242,
+    "d": "2025-01-16",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "6MrRFAKM814",
+    "t": 2207,
+    "d": "2024-11-13",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BILMZyLkaKA",
+    "t": 5893,
+    "d": "2024-10-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 5973,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "d7iaRrAImto",
+    "t": 2258,
+    "d": "2024-01-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "金木犀",
+  "artist": "くじら feat.Ado",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 936,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "ねむるまち",
+  "artist": "くじら feat.yama",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 707,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Toxic Luv",
+  "artist": "春野",
+  "cat": "vocaloid",
+  "src": null,
+  "n": 2,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 459,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "4flP14V9uRI",
+    "t": 4803,
+    "d": "2026-06-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "Limbo",
+  "artist": "春野",
+  "cat": "vocaloid",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "YUnpx-WpTGA",
+    "t": 244,
+    "d": "2026-10-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
   "title": "アイシカケ",
   "artist": "音乃瀬奏",
   "cat": "holo",
@@ -2925,51 +3672,6 @@
   ]
  },
  {
-  "title": "One Last Kiss",
-  "artist": "宇多田ヒカル",
-  "cat": "anime",
-  "src": "シン・エヴァンゲリオン劇場版",
-  "n": 4,
-  "perfs": [
-   {
-    "v": "8JNJ8GYgTQk",
-    "t": 667,
-    "d": "2026-08-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Kib9k58WLn0",
-    "t": 763,
-    "d": "2026-07-01",
-    "a": false,
-    "L": "L|AZKi生誕3Dライブ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 4288,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "4vNBqHltAXs",
-    "t": 685,
-    "d": "2023-10-25",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "晩餐歌",
   "artist": "tuki.",
   "cat": "jpop",
@@ -3573,24 +4275,6 @@
   ]
  },
  {
-  "title": "Toxic Luv",
-  "artist": "春野",
-  "cat": "vocaloid",
-  "src": null,
-  "n": 1,
-  "perfs": [
-   {
-    "v": "4flP14V9uRI",
-    "t": 4803,
-    "d": "2026-06-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "別の人の彼女になったよ",
   "artist": "wacci",
   "cat": "jpop",
@@ -3637,78 +4321,6 @@
     "v": "NIYGzltMSdw",
     "t": 1166,
     "d": "2023-09-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "LADY",
-  "artist": "米津玄師",
-  "cat": "jpop",
-  "src": null,
-  "n": 7,
-  "perfs": [
-   {
-    "v": "4flP14V9uRI",
-    "t": 2979,
-    "d": "2026-06-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "KURAzY1Z7eM",
-    "t": 4007,
-    "d": "2026-01-22",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 2892,
-    "d": "2025-11-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 740,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 5666,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "14p3fI3IiRU",
-    "t": 1653,
-    "d": "2024-02-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "U-Cs4R1yM3g",
-    "t": 324,
-    "d": "2023-09-12",
     "a": false,
     "L": null,
     "r": 1,
@@ -3826,87 +4438,6 @@
     "v": "h-B3Qz1dL3g",
     "t": 320,
     "d": "2023-12-14",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "地球儀",
-  "artist": "米津玄師",
-  "cat": "anime",
-  "src": "君たちはどう生きるか",
-  "n": 8,
-  "perfs": [
-   {
-    "v": "4flP14V9uRI",
-    "t": 1873,
-    "d": "2026-06-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "eUkFxmnIIOA",
-    "t": 6786,
-    "d": "2025-07-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "9wtCB53TKo4",
-    "t": 5629,
-    "d": "2025-02-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "sjJUx-I2Rro",
-    "t": 242,
-    "d": "2025-01-16",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "6MrRFAKM814",
-    "t": 2207,
-    "d": "2024-11-13",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BILMZyLkaKA",
-    "t": 5893,
-    "d": "2024-10-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 5973,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "d7iaRrAImto",
-    "t": 2258,
-    "d": "2024-01-02",
     "a": false,
     "L": null,
     "r": 1,
@@ -5113,60 +5644,6 @@
     "v": "8GDyZ9EPPMs",
     "t": 366,
     "d": "2023-12-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "不可思議のカルテ",
-  "artist": "青ブタ ヒロインズ",
-  "cat": "anime",
-  "src": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-  "n": 5,
-  "perfs": [
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 6784,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "zZ2Ce3eDamU",
-    "t": 1423,
-    "d": "2026-04-20",
-    "a": false,
-    "L": "L|IN PROGRESS",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "KgEDxIOyQ78",
-    "t": 4039,
-    "d": "2025-12-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "CCjz0q-Rbwk",
-    "t": 716,
-    "d": "2025-10-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Wreee0go3s4",
-    "t": 1581,
-    "d": "2025-08-17",
     "a": false,
     "L": null,
     "r": 1,
@@ -7164,60 +7641,6 @@
   ]
  },
  {
-  "title": "ホシアイ",
-  "artist": "レフティーモンスターP",
-  "cat": "vocaloid",
-  "src": null,
-  "n": 5,
-  "perfs": [
-   {
-    "v": "bTNx6xRYLrQ",
-    "t": 4211,
-    "d": "2025-12-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 8923,
-    "d": "2025-11-06",
-    "a": true,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "IuoVrIn4OcM",
-    "t": 894,
-    "d": "2024-07-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "yi18oU52mgk",
-    "t": 2922,
-    "d": "2024-01-24",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "R7WkWL1zk2g",
-    "t": 458,
-    "d": "2023-10-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "カトラリー",
   "artist": "有機酸",
   "cat": "vocaloid",
@@ -8028,69 +8451,6 @@
   ]
  },
  {
-  "title": "ニア",
-  "artist": "夏代孝明",
-  "cat": "etc",
-  "src": "@utaite",
-  "n": 6,
-  "perfs": [
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 8561,
-    "d": "2025-11-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 1478,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "yi18oU52mgk",
-    "t": 2600,
-    "d": "2024-01-24",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "yPhXfmeiqas",
-    "t": 1426,
-    "d": "2023-11-22",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "NIYGzltMSdw",
-    "t": 2666,
-    "d": "2023-09-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OSnR4RVn99c",
-    "t": 1309,
-    "d": "2023-09-17",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "Departures 〜あなたにおくるアイの歌〜",
   "artist": "EGOIST",
   "cat": "anime",
@@ -8184,60 +8544,6 @@
     "d": "2024-05-05",
     "a": false,
     "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "Cheerful Vibes Echo",
-  "artist": "音乃瀬奏",
-  "cat": "holo",
-  "src": null,
-  "n": 5,
-  "perfs": [
-   {
-    "v": "nHu9HRo-wXM",
-    "t": 5438,
-    "d": "2025-11-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Wreee0go3s4",
-    "t": 6977,
-    "d": "2025-08-17",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "MQr9XHYCm5A",
-    "t": 0,
-    "d": "2025-08-10",
-    "a": false,
-    "L": "V|Concept Movie",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "z1bLSEcoo7E",
-    "t": 543,
-    "d": "2025-08-09",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "MUbaO277HNo",
-    "t": 0,
-    "d": "2025-08-09",
-    "a": false,
-    "L": "V|Concept Movie",
     "r": 1,
     "i": null
    }
@@ -10782,69 +11088,6 @@
   ]
  },
  {
-  "title": "泡沫メイビー",
-  "artist": "ReGLOSS",
-  "cat": "holo",
-  "src": null,
-  "n": 6,
-  "perfs": [
-   {
-    "v": "gT1ARDYPxPs",
-    "t": 16539,
-    "d": "2025-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "qc2owX4GFwA",
-    "t": 1074,
-    "d": "2025-03-30",
-    "a": false,
-    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "sjJUx-I2Rro",
-    "t": 2320,
-    "d": "2025-01-16",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "wIYvks57cQA",
-    "t": 2453,
-    "d": "2024-09-28",
-    "a": false,
-    "L": "L|ReGLOSS 3Dお披露目",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "fzojx27z2Go",
-    "t": 1458,
-    "d": "2024-08-27",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "-pfI25EsoRs",
-    "t": 0,
-    "d": "2024-08-10",
-    "a": false,
-    "L": "V|Official MV",
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "ハロ／ハワユ",
   "artist": "ナノウ",
   "cat": "vocaloid",
@@ -11116,24 +11359,6 @@
     "v": "ZDG_F2w1z8w",
     "t": 4690,
     "d": "2024-03-13",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "雨音ノイズ",
-  "artist": "40mP",
-  "cat": "vocaloid",
-  "src": null,
-  "n": 1,
-  "perfs": [
-   {
-    "v": "gT1ARDYPxPs",
-    "t": 8313,
-    "d": "2025-06-07",
     "a": false,
     "L": null,
     "r": 1,
@@ -11484,42 +11709,6 @@
   ]
  },
  {
-  "title": "余所事",
-  "artist": "におP",
-  "cat": "vocaloid",
-  "src": null,
-  "n": 1,
-  "perfs": [
-   {
-    "v": "_Q3feRXFUbI",
-    "t": 2640,
-    "d": "2025-05-30",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "ドーパミント！BPM103",
-  "artist": "東京事変",
-  "cat": "jpop",
-  "src": null,
-  "n": 1,
-  "perfs": [
-   {
-    "v": "_Q3feRXFUbI",
-    "t": 2374,
-    "d": "2025-05-30",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "ドラ1独走",
   "artist": "椎名林檎と新しい学校のリーダーズ",
   "cat": "jpop",
@@ -11529,24 +11718,6 @@
    {
     "v": "_Q3feRXFUbI",
     "t": 2134,
-    "d": "2025-05-30",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "秘密",
-  "artist": "東京事変",
-  "cat": "jpop",
-  "src": null,
-  "n": 1,
-  "perfs": [
-   {
-    "v": "_Q3feRXFUbI",
-    "t": 1820,
     "d": "2025-05-30",
     "a": false,
     "L": null,
