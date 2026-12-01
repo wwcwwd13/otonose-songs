@@ -16,6 +16,7 @@ HTML = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title id="page-title"></title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23201b2d%22%2F%3E%3Cg%20fill%3D%22%23ffd45e%22%3E%3Cpath%20d%3D%22M10.5%209%2025%205.5v14h-2.5V11l-9.5%202.3V23h-2.5z%22%2F%3E%3Cellipse%20cx%3D%229%22%20cy%3D%2223.4%22%20rx%3D%224%22%20ry%3D%223.1%22%20transform%3D%22rotate(-18%209%2023.4)%22%2F%3E%3Cellipse%20cx%3D%2221%22%20cy%3D%2220.2%22%20rx%3D%224.1%22%20ry%3D%223.1%22%20transform%3D%22rotate(-18%2021%2020.2)%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>
 :root{
   --bg:#12101a; --bg2:#1a1726; --card:#211d2f; --card2:#282338;
