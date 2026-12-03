@@ -1,5 +1,1256 @@
 [
  {
+  "title": "Lucky Loud",
+  "artist": "ReGLOSS",
+  "cat": "holo",
+  "src": null,
+  "n": 4,
+  "perfs": [
+   {
+    "v": "OEVnjgkzn-0",
+    "t": 2780,
+    "d": "2026-11-29",
+    "a": false,
+    "L": "L|ReGLOSS AR LIVE X-ReCHORD (Free Preview)",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "a8GYotCWqxs",
+    "t": 3452,
+    "d": "2026-05-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "segXDFnmX7o",
+    "t": 3383,
+    "d": "2026-04-05",
+    "a": false,
+    "L": "L|ReGLOSS Lucky Loud 3D配信",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "hvqSFRncqMA",
+    "t": 0,
+    "d": "2026-04-05",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "シンメトリー",
+  "artist": "ReGLOSS",
+  "cat": "holo",
+  "src": null,
+  "n": 10,
+  "perfs": [
+   {
+    "v": "OEVnjgkzn-0",
+    "t": 2187,
+    "d": "2026-11-29",
+    "a": false,
+    "L": "L|ReGLOSS AR LIVE X-ReCHORD (Free Preview)",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "qc2owX4GFwA",
+    "t": 1262,
+    "d": "2025-03-30",
+    "a": false,
+    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BILMZyLkaKA",
+    "t": 1536,
+    "d": "2024-10-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "wIYvks57cQA",
+    "t": 885,
+    "d": "2024-09-28",
+    "a": false,
+    "L": "L|ReGLOSS 3Dお披露目",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 7914,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nNjpdHfB70Y",
+    "t": 5327,
+    "d": "2024-05-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "0O36pmT9TBw",
+    "t": 1822,
+    "d": "2024-05-05",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Ec8OAZot2-w",
+    "t": 4073,
+    "d": "2024-04-03",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "ez2eEOWtex4",
+    "t": 3617,
+    "d": "2024-04-01",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "5ADaIvhhcCU",
+    "t": 0,
+    "d": "2024-03-24",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "瞬間ハートビート",
+  "artist": "ReGLOSS",
+  "cat": "holo",
+  "src": null,
+  "n": 122,
+  "perfs": [
+   {
+    "v": "OEVnjgkzn-0",
+    "t": 1982,
+    "d": "2026-11-29",
+    "a": false,
+    "L": "L|ReGLOSS AR LIVE X-ReCHORD (Free Preview)",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gT1ARDYPxPs",
+    "t": 16816,
+    "d": "2025-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "qc2owX4GFwA",
+    "t": 475,
+    "d": "2025-03-30",
+    "a": false,
+    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "k8Jjwu3YwPo",
+    "t": 3741,
+    "d": "2024-12-31",
+    "a": false,
+    "L": "L|hololive COUNTDOWN LIVE 2024▷2025",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "7yd-jMk7lIs",
+    "t": 368,
+    "d": "2024-11-15",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OG7UMECO_fI",
+    "t": 0,
+    "d": "2024-10-17",
+    "a": false,
+    "L": "V|推しカメラ",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BILMZyLkaKA",
+    "t": 6972,
+    "d": "2024-10-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "wIYvks57cQA",
+    "t": 676,
+    "d": "2024-09-28",
+    "a": false,
+    "L": "L|ReGLOSS 3Dお披露目",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 3312,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 7510,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "nNjpdHfB70Y",
+    "t": 5598,
+    "d": "2024-05-29",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Ec8OAZot2-w",
+    "t": 367,
+    "d": "2024-04-03",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "ez2eEOWtex4",
+    "t": 2557,
+    "d": "2024-04-01",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "oH9B9bNB7ks",
+    "t": 541,
+    "d": "2024-03-27",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 23730,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 100
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 23525,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 99
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 23312,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 98
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 23101,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 97
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 22897,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 96
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 22687,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 95
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 22474,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 94
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 22268,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 93
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 22057,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 92
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 21843,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 91
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 21289,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 90
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 21083,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 89
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 20869,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 88
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 20661,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 87
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 20451,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 86
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 20244,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 85
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 20031,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 84
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 19821,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 83
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 19611,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 82
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 19401,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 81
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 19191,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 80
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 18982,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 79
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 18771,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 78
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 18561,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 77
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 18353,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 76
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 18141,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 75
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 17932,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 74
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 17727,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 73
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 17507,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 72
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 17301,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 71
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 16631,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 70
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 16422,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 69
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 16210,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 68
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 16001,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 67
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 15791,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 66
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 15581,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 65
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 15370,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 64
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 15162,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 63
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 14952,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 62
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 14735,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 61
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 14532,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 60
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 14322,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 59
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 14112,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 58
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 13902,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 57
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 13692,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 56
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 13482,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 55
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 13272,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 54
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 13063,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 53
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 12854,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 52
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 12642,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 51
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 10547,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 50
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 10337,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 49
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 10128,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 48
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 9918,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 47
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 9709,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 46
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 9498,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 45
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 9287,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 44
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 9078,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 43
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 8869,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 42
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 8659,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 41
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 8448,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 40
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 8239,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 39
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 8028,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 38
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 7818,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 37
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 7609,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 36
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 7398,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 35
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 7189,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 34
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 6979,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 33
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 6768,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 32
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 6558,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 31
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 6349,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 30
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 6139,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 29
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 5929,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 28
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 5720,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 27
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 5510,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 26
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 5300,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 25
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 5090,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 24
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 4881,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 23
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 4670,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 22
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 4460,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 21
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 4251,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 20
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 4041,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 19
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 3831,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 18
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 3621,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 17
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 3413,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 16
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 3201,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 15
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 2991,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 14
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 2781,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 13
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 2572,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 12
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 2361,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 11
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 2153,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 10
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 1942,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 9
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 1732,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 8
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 1522,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 7
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 1313,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 6
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 1103,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 5
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 892,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 4
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 683,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 3
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 468,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 2
+   },
+   {
+    "v": "woCEixptAPY",
+    "t": 261,
+    "d": "2024-03-26",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": 1
+   },
+   {
+    "v": "YrwsxnW-aow",
+    "t": 7113,
+    "d": "2024-03-20",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "OJM1IyrwAbk",
+    "t": 4341,
+    "d": "2024-03-09",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "l8Qp7LVPY0Y",
+    "t": 4580,
+    "d": "2024-02-14",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "BoT8SjHO5_c",
+    "t": 3845,
+    "d": "2023-12-28",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gg4-SvzmMBg",
+    "t": 3014,
+    "d": "2023-12-05",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "E5_kcFeb4w8",
+    "t": 3703,
+    "d": "2023-11-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gZIS-GATJFw",
+    "t": 706,
+    "d": "2023-09-28",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Ix_uXN_ybxc",
+    "t": 0,
+    "d": "2023-09-04",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
   "title": "One Last Kiss",
   "artist": "宇多田ヒカル",
   "cat": "anime",
@@ -4692,42 +5943,6 @@
     "d": "2023-10-25",
     "a": false,
     "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "Lucky Loud",
-  "artist": "ReGLOSS",
-  "cat": "holo",
-  "src": null,
-  "n": 3,
-  "perfs": [
-   {
-    "v": "a8GYotCWqxs",
-    "t": 3452,
-    "d": "2026-05-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "segXDFnmX7o",
-    "t": 3383,
-    "d": "2026-04-05",
-    "a": false,
-    "L": "L|ReGLOSS Lucky Loud 3D配信",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "hvqSFRncqMA",
-    "t": 0,
-    "d": "2026-04-05",
-    "a": false,
-    "L": "V|Official MV",
     "r": 1,
     "i": null
    }
@@ -9990,1104 +11205,6 @@
   ]
  },
  {
-  "title": "瞬間ハートビート",
-  "artist": "ReGLOSS",
-  "cat": "holo",
-  "src": null,
-  "n": 121,
-  "perfs": [
-   {
-    "v": "gT1ARDYPxPs",
-    "t": 16816,
-    "d": "2025-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "qc2owX4GFwA",
-    "t": 475,
-    "d": "2025-03-30",
-    "a": false,
-    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "k8Jjwu3YwPo",
-    "t": 3741,
-    "d": "2024-12-31",
-    "a": false,
-    "L": "L|hololive COUNTDOWN LIVE 2024▷2025",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "7yd-jMk7lIs",
-    "t": 368,
-    "d": "2024-11-15",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OG7UMECO_fI",
-    "t": 0,
-    "d": "2024-10-17",
-    "a": false,
-    "L": "V|推しカメラ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BILMZyLkaKA",
-    "t": 6972,
-    "d": "2024-10-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "wIYvks57cQA",
-    "t": 676,
-    "d": "2024-09-28",
-    "a": false,
-    "L": "L|ReGLOSS 3Dお披露目",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 3312,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 7510,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nNjpdHfB70Y",
-    "t": 5598,
-    "d": "2024-05-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Ec8OAZot2-w",
-    "t": 367,
-    "d": "2024-04-03",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "ez2eEOWtex4",
-    "t": 2557,
-    "d": "2024-04-01",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "oH9B9bNB7ks",
-    "t": 541,
-    "d": "2024-03-27",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 23730,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 100
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 23525,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 99
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 23312,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 98
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 23101,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 97
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 22897,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 96
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 22687,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 95
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 22474,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 94
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 22268,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 93
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 22057,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 92
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 21843,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 91
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 21289,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 90
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 21083,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 89
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 20869,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 88
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 20661,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 87
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 20451,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 86
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 20244,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 85
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 20031,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 84
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 19821,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 83
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 19611,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 82
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 19401,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 81
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 19191,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 80
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 18982,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 79
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 18771,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 78
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 18561,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 77
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 18353,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 76
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 18141,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 75
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 17932,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 74
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 17727,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 73
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 17507,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 72
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 17301,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 71
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 16631,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 70
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 16422,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 69
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 16210,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 68
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 16001,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 67
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 15791,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 66
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 15581,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 65
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 15370,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 64
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 15162,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 63
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 14952,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 62
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 14735,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 61
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 14532,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 60
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 14322,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 59
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 14112,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 58
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 13902,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 57
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 13692,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 56
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 13482,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 55
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 13272,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 54
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 13063,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 53
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 12854,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 52
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 12642,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 51
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 10547,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 50
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 10337,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 49
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 10128,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 48
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 9918,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 47
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 9709,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 46
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 9498,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 45
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 9287,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 44
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 9078,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 43
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 8869,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 42
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 8659,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 41
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 8448,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 40
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 8239,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 39
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 8028,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 38
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 7818,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 37
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 7609,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 36
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 7398,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 35
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 7189,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 34
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 6979,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 33
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 6768,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 32
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 6558,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 31
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 6349,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 30
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 6139,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 29
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 5929,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 28
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 5720,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 27
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 5510,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 26
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 5300,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 25
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 5090,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 24
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 4881,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 23
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 4670,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 22
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 4460,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 21
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 4251,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 20
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 4041,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 19
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 3831,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 18
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 3621,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 17
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 3413,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 16
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 3201,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 15
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 2991,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 14
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 2781,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 13
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 2572,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 12
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 2361,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 11
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 2153,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 10
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 1942,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 9
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 1732,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 8
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 1522,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 7
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 1313,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 6
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 1103,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 5
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 892,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 4
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 683,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 3
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 468,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 2
-   },
-   {
-    "v": "woCEixptAPY",
-    "t": 261,
-    "d": "2024-03-26",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": 1
-   },
-   {
-    "v": "YrwsxnW-aow",
-    "t": 7113,
-    "d": "2024-03-20",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "OJM1IyrwAbk",
-    "t": 4341,
-    "d": "2024-03-09",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "l8Qp7LVPY0Y",
-    "t": 4580,
-    "d": "2024-02-14",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BoT8SjHO5_c",
-    "t": 3845,
-    "d": "2023-12-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "gg4-SvzmMBg",
-    "t": 3014,
-    "d": "2023-12-05",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "E5_kcFeb4w8",
-    "t": 3703,
-    "d": "2023-11-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "gZIS-GATJFw",
-    "t": 706,
-    "d": "2023-09-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Ix_uXN_ybxc",
-    "t": 0,
-    "d": "2023-09-04",
-    "a": false,
-    "L": "V|Official MV",
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "ハロ／ハワユ",
   "artist": "ナノウ",
   "cat": "vocaloid",
@@ -12099,96 +12216,6 @@
     "d": "2024-01-31",
     "a": false,
     "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "シンメトリー",
-  "artist": "ReGLOSS",
-  "cat": "holo",
-  "src": null,
-  "n": 9,
-  "perfs": [
-   {
-    "v": "qc2owX4GFwA",
-    "t": 1262,
-    "d": "2025-03-30",
-    "a": false,
-    "L": "L|ReGLOSS Sakura Mirage 3Dライブ",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "BILMZyLkaKA",
-    "t": 1536,
-    "d": "2024-10-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "wIYvks57cQA",
-    "t": 885,
-    "d": "2024-09-28",
-    "a": false,
-    "L": "L|ReGLOSS 3Dお披露目",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 7914,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "nNjpdHfB70Y",
-    "t": 5327,
-    "d": "2024-05-29",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "0O36pmT9TBw",
-    "t": 1822,
-    "d": "2024-05-05",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Ec8OAZot2-w",
-    "t": 4073,
-    "d": "2024-04-03",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "ez2eEOWtex4",
-    "t": 3617,
-    "d": "2024-04-01",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "5ADaIvhhcCU",
-    "t": 0,
-    "d": "2024-03-24",
-    "a": false,
-    "L": "V|Official MV",
     "r": 1,
     "i": null
    }
