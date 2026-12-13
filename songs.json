@@ -1,5 +1,23 @@
 [
  {
+  "title": "だいすきな平日",
+  "artist": "おだまよ",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "yaLXIeUfHsU",
+    "t": 0,
+    "d": "2026-12-13",
+    "a": false,
+    "L": "V|Short cover",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
   "title": "Lucky Loud",
   "artist": "ReGLOSS",
   "cat": "holo",
