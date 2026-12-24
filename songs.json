@@ -1,5 +1,230 @@
 [
  {
+  "title": "You & 合図",
+  "artist": "音乃瀬奏",
+  "cat": "holo",
+  "src": null,
+  "n": 7,
+  "perfs": [
+   {
+    "v": "P1mfvW3qnEA",
+    "t": 956,
+    "d": "2026-12-24",
+    "a": false,
+    "L": "L|ホロクリスマス歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "irjNowlxPMc",
+    "t": 3354,
+    "d": "2026-10-06",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "8JNJ8GYgTQk",
+    "t": 3815,
+    "d": "2026-08-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "a8GYotCWqxs",
+    "t": 5280,
+    "d": "2026-05-21",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "cM9H5jKzU1g",
+    "t": 15956,
+    "d": "2026-05-02",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "zZ2Ce3eDamU",
+    "t": 3850,
+    "d": "2026-04-20",
+    "a": false,
+    "L": "L|IN PROGRESS",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "_xwOiIMM2a4",
+    "t": 0,
+    "d": "2026-04-20",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "アイシカケ",
+  "artist": "音乃瀬奏",
+  "cat": "holo",
+  "src": null,
+  "n": 4,
+  "perfs": [
+   {
+    "v": "P1mfvW3qnEA",
+    "t": 688,
+    "d": "2026-12-24",
+    "a": false,
+    "L": "L|ホロクリスマス歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "gX9AoYgK46A",
+    "t": 1390,
+    "d": "2026-10-19",
+    "a": false,
+    "L": "L|歌うまスンギ歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "QvUi6KG4FRI",
+    "t": 2569,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "L|Acoustic Live",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "LjuKylF4udw",
+    "t": 0,
+    "d": "2026-10-12",
+    "a": false,
+    "L": "V|Official MV",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "結び",
+  "artist": "Ayumu Imazu",
+  "cat": "jpop",
+  "src": null,
+  "n": 1,
+  "perfs": [
+   {
+    "v": "P1mfvW3qnEA",
+    "t": 411,
+    "d": "2026-12-24",
+    "a": false,
+    "L": "L|ホロクリスマス歌枠リレー",
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
+  "title": "星座になれたら",
+  "artist": "結束バンド",
+  "cat": "anime",
+  "src": "ぼっち・ざ・ろっく！",
+  "n": 9,
+  "perfs": [
+   {
+    "v": "P1mfvW3qnEA",
+    "t": 91,
+    "d": "2026-12-24",
+    "a": false,
+    "L": "L|ホロクリスマス歌枠リレー",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "fO2ejfMaS4Q",
+    "t": 2219,
+    "d": "2026-03-04",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "Wreee0go3s4",
+    "t": 6706,
+    "d": "2025-08-17",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "T4tyP1lqd_E",
+    "t": 2610,
+    "d": "2025-01-27",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "FVWcmKURIWQ",
+    "t": 1076,
+    "d": "2024-09-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "wGgtLWW48Yw",
+    "t": 0,
+    "d": "2024-08-27",
+    "a": false,
+    "L": "V|cover",
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "igOa9fUQxcg",
+    "t": 7177,
+    "d": "2024-06-07",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "E5_kcFeb4w8",
+    "t": 653,
+    "d": "2023-11-08",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   },
+   {
+    "v": "U-Cs4R1yM3g",
+    "t": 3385,
+    "d": "2023-09-12",
+    "a": false,
+    "L": null,
+    "r": 1,
+    "i": null
+   }
+  ]
+ },
+ {
   "title": "だいすきな平日",
   "artist": "おだまよ",
   "cat": "jpop",
@@ -2016,42 +2241,6 @@
   ]
  },
  {
-  "title": "アイシカケ",
-  "artist": "音乃瀬奏",
-  "cat": "holo",
-  "src": null,
-  "n": 3,
-  "perfs": [
-   {
-    "v": "gX9AoYgK46A",
-    "t": 1390,
-    "d": "2026-10-19",
-    "a": false,
-    "L": "L|歌うまスンギ歌枠リレー",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "QvUi6KG4FRI",
-    "t": 2569,
-    "d": "2026-10-12",
-    "a": false,
-    "L": "L|Acoustic Live",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "LjuKylF4udw",
-    "t": 0,
-    "d": "2026-10-12",
-    "a": false,
-    "L": "V|Official MV",
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
   "title": "ビビデバ",
   "artist": "星街すいせい",
   "cat": "holo",
@@ -2730,69 +2919,6 @@
     "d": "2025-04-20",
     "a": false,
     "L": "L|The First Note",
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "You & 合図",
-  "artist": "音乃瀬奏",
-  "cat": "holo",
-  "src": null,
-  "n": 6,
-  "perfs": [
-   {
-    "v": "irjNowlxPMc",
-    "t": 3354,
-    "d": "2026-10-06",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "8JNJ8GYgTQk",
-    "t": 3815,
-    "d": "2026-08-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "a8GYotCWqxs",
-    "t": 5280,
-    "d": "2026-05-21",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "cM9H5jKzU1g",
-    "t": 15956,
-    "d": "2026-05-02",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "zZ2Ce3eDamU",
-    "t": 3850,
-    "d": "2026-04-20",
-    "a": false,
-    "L": "L|IN PROGRESS",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "_xwOiIMM2a4",
-    "t": 0,
-    "d": "2026-04-20",
-    "a": false,
-    "L": "V|Official MV",
     "r": 1,
     "i": null
    }
@@ -7732,87 +7858,6 @@
     "v": "gZIS-GATJFw",
     "t": 2404,
     "d": "2023-09-28",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   }
-  ]
- },
- {
-  "title": "星座になれたら",
-  "artist": "結束バンド",
-  "cat": "anime",
-  "src": "ぼっち・ざ・ろっく！",
-  "n": 8,
-  "perfs": [
-   {
-    "v": "fO2ejfMaS4Q",
-    "t": 2219,
-    "d": "2026-03-04",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "Wreee0go3s4",
-    "t": 6706,
-    "d": "2025-08-17",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "T4tyP1lqd_E",
-    "t": 2610,
-    "d": "2025-01-27",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "FVWcmKURIWQ",
-    "t": 1076,
-    "d": "2024-09-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "wGgtLWW48Yw",
-    "t": 0,
-    "d": "2024-08-27",
-    "a": false,
-    "L": "V|cover",
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "igOa9fUQxcg",
-    "t": 7177,
-    "d": "2024-06-07",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "E5_kcFeb4w8",
-    "t": 653,
-    "d": "2023-11-08",
-    "a": false,
-    "L": null,
-    "r": 1,
-    "i": null
-   },
-   {
-    "v": "U-Cs4R1yM3g",
-    "t": 3385,
-    "d": "2023-09-12",
     "a": false,
     "L": null,
     "r": 1,
