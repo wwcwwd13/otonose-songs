@@ -5,6 +5,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 
 DATES = {
+"1hEmuJOxNTI":"2026-12-31",
 "OEVnjgkzn-0":"2026-11-29",
 "yaLXIeUfHsU":"2026-12-13",
 "P1mfvW3qnEA":"2026-12-24",
